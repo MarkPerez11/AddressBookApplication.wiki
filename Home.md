@@ -17,7 +17,7 @@ The state of this system is completed. All methods are working without problems,
 file:///C:/Users/perez/Documents/package-summary.html
 
 # UML/Design:
-![](https://github.com/MarkPerez11/AddressBookApplication/blob/master/wiki_images/UML%20class_%20Lucidchart%20-%20Google%20Chrome%202_24_2021%2010_59_13%20PM.png)
+https://github.com/MarkPerez11/AddressBookApplication/blob/master/wiki_images/UML%20class_%20Lucidchart%20-%20Google%20Chrome%202_24_2021%2010_59_13%20PM%20(2).png
 
 # Working Screenshots:
 ![](https://github.com/MarkPerez11/AddressBookApplication/blob/master/wiki_images/Run%20-%20AddressBookApplication%202_24_2021%205_08_22%20PM.png)
